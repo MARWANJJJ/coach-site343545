@@ -1,0 +1,10 @@
+{
+  "buildCommand": "npm install",
+  "outputDirectory": "public",
+  "framework": "express",
+  "functions": {
+    "backend.js": {
+      "runtime": "nodejs18.x"
+    }
+  }
+}
